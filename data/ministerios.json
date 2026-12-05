@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T19:29:11.323361+00:00",
+  "atualizado_em": "2026-12-05T02:47:48.977908+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,7 +19,68 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Da previsão de chuvas à mobilização de equipes, Brasil testa resposta integrada a desastres",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/da-previsao-de-chuvas-a-mobilizacao-de-equipes-brasil-testa-resposta-integrada-a-desastres",
+          "data": "04/12/2026",
+          "resumo": "Com participação do Cemaden/MCTI, exercício simulou uma emergência em Santa Catarina e avaliou a atuação de diferentes setores do Governo Federal"
+        },
+        {
+          "titulo": "MCTI lança oficialmente novo relatório de transparência climática do Brasil",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-lanca-oficialmente-novo-relatorio-de-transparencia-climatica-do-brasil",
+          "data": "03/12/2026",
+          "resumo": "Documento entregue à Convenção do Clima durante a COP31, que apresenta panorama dos esforços nacionais no enfrentamento da mudança do clima, está disponível em português"
+        },
+        {
+          "titulo": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia",
+          "data": "03/12/2026",
+          "resumo": "Recursos contemplam 24 projetos, incluindo a implementação do Centro Nacional de Inteligência Artificial para a Indústria, que receberá R$ 195 milhões"
+        },
+        {
+          "titulo": "Jovem do interior do Amazonas cria jogo para apresentar mulheres cientistas da Amazônia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/jovem-do-interior-do-amazonas-cria-jogo-para-apresentar-mulheres-cientistas-da-amazonia",
+          "data": "03/12/2026",
+          "resumo": "Na 23ª SNCT, pesquisadoras do Instituto Mamirauá viraram personagens de jogo que desafiou o público a descobrir o que elas estudam"
+        },
+        {
+          "titulo": "Publicação reúne informações para melhor compreender o fenômeno El Niño-Oscilação Sul",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/publicacao-reune-informacoes-para-melhor-compreender-o-fenomeno-el-nino-oscilacao-sul",
+          "data": "03/12/2026",
+          "resumo": "Iniciativa do projeto Ciência&Clima e do CPTEC-INPE detalha aspectos meteorológicos, explica como é calculada a intensidade, as fases de evolução e as conexões com outros fenômenos climáticos e a mudança do clima"
+        },
+        {
+          "titulo": "Dia Nacional da Astronomia: ciência presente no nosso dia a dia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/dia-nacional-da-astronomia-ciencia-presente-no-nosso-dia-a-dia",
+          "data": "02/12/2026",
+          "resumo": "Do monitoramento de asteroides ao uso de satélites na agricultura, a data destaca a importância da astronomia para a sociedade"
+        },
+        {
+          "titulo": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
+          "data": "02/12/2026",
+          "resumo": "Com participação coordenada pelo MCTI, delegação brasileira reuniu 12 cientistas e inovadores em eventos de cooperação internacional na Índia"
+        },
+        {
+          "titulo": "Cid Manso de Mello Vianna assume direção do LNCC com foco na formação de especialistas e na inteligência artificial",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial",
+          "data": "02/12/2026",
+          "resumo": "Cerimônia de posse contou com a participação da ministra Luciana Santos, que destacou o papel do laboratório na ampliação da capacidade computacional brasileira e na soberania tecnológica do país"
+        },
+        {
+          "titulo": "MCTI e MDHC criam Rede de Pesquisa Científica para apoiar identificação de mortos e desaparecidos políticos da ditadura",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-e-mdhc-criam-rede-de-pesquisa-cientifica-para-apoiar-identificacao-de-mortos-e-desaparecidos-politicos-da-ditadura",
+          "data": "02/12/2026",
+          "resumo": "Iniciativa anunciada pelas ministras Luciana Santos e Janine Mello vai fortalecer investigações científicas e a busca por respostas às famílias das vítimas"
+        },
+        {
+          "titulo": "Promovida pelo Instituto Mamirauá, feira em Tefé mostra força do manejo do pirarucu",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/promovida-pelo-instituto-mamiraua-feira-em-tefe-mostra-forca-do-manejo-do-pirarucu",
+          "data": "01/12/2026",
+          "resumo": "O encontro ocorreu em 28 e 29 de novembro, em Tefé (AM). O faturamento foi de cerca de R$ 130 mil"
+        }
+      ],
       "agenda": {
         "resumo": "1 Ter 2 Qua 3 Qui 4 Sex 5 Sáb 6 Dom 7 Seg Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
