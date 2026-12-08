@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T06:59:58.434013+00:00",
+  "atualizado_em": "2026-12-08T22:06:59.730115+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -21,16 +21,22 @@
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
       "noticias": [
         {
+          "titulo": "Sal da Terra: MCTI e Embrapa entregam primeira unidade de Agricultura Biossalina",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina",
+          "data": "08/12/2026",
+          "resumo": "Instalada na comunidade Fazenda Mata, em Sumé (PB), estrutura utiliza tecnologias para produção de alimentos e geração de renda no Semiárido"
+        },
+        {
           "titulo": "Contribuições estratégicas para a agenda climática do Brasil marcam os 30 anos do projeto Ciência&Clima",
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/contribuicoes-estrategicas-para-a-agenda-climatica-do-brasil-marcam-os-30-anos-do-projeto-ciencia-clima",
           "data": "07/12/2026",
           "resumo": "Publicação bilíngue destaca legados e avanços para a transparência climática nacional por meio da cooperação técnica internacional entre MCTI, PNUD e GEF"
         },
         {
-          "titulo": "23ª SNCT ampliou acesso à ciência com salas de acolhimento e recursos de acessibilidade",
+          "titulo": "23ª SNCT ampliou acesso à ciência com sala de acolhimento e recursos de acessibilidade",
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/23a-snct-ampliou-acesso-a-ciencia-com-salas-de-acolhimento-e-recursos-de-acessibilidade",
           "data": "07/12/2026",
-          "resumo": "Com salas de descanso e atendimento especializado, iniciativa amplia o acesso à popularização científica durante a feira"
+          "resumo": "Com salas de autorregulação e atendimento especializado, iniciativa amplia o acesso à popularização científica durante a feira"
         },
         {
           "titulo": "MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí",
@@ -73,12 +79,6 @@
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/dia-nacional-da-astronomia-ciencia-presente-no-nosso-dia-a-dia",
           "data": "02/12/2026",
           "resumo": "Do monitoramento de asteroides ao uso de satélites na agricultura, a data destaca a importância da astronomia para a sociedade"
-        },
-        {
-          "titulo": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
-          "data": "02/12/2026",
-          "resumo": "Com participação coordenada pelo MCTI, delegação brasileira reuniu 12 cientistas e inovadores em eventos de cooperação internacional na Índia"
         }
       ],
       "agenda": {
