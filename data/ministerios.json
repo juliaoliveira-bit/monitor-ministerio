@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T09:15:17.885156+00:00",
+  "atualizado_em": "2026-12-11T03:56:43.384230+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -20,6 +20,12 @@
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
       "noticias": [
+        {
+          "titulo": "MCTI destina R$ 15 milhões à criação de rede de pesquisa em igualdade racial",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-destina-r-15-milhoes-a-criacao-de-rede-de-pesquisa-em-igualdade-racial",
+          "data": "10/12/2026",
+          "resumo": "Ministra Luciana Santos assinou termo de celebração durante a 8ª Plenária do Conselhão, em Brasília. Iniciativa vai subsidiar políticas públicas de enfrentamento ao racismo"
+        },
         {
           "titulo": "Ministra Luciana Santos participa de evento sobre os desafios da indústria brasileira",
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/ministra-luciana-santos-participa-de-evento-sobre-os-desafios-da-industria-brasileira",
@@ -73,16 +79,10 @@
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/23a-snct-ampliou-acesso-a-ciencia-com-salas-de-acolhimento-e-recursos-de-acessibilidade",
           "data": "07/12/2026",
           "resumo": "Com salas de autorregulação e atendimento especializado, iniciativa amplia o acesso à popularização científica durante a feira"
-        },
-        {
-          "titulo": "MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui",
-          "data": "05/12/2026",
-          "resumo": "Nova estrutura executada pela RNP amplia a capacidade de prevenção, monitoramento e resposta a ameaças cibernéticas no Nordeste"
         }
       ],
       "agenda": {
-        "resumo": "7 Seg 8 Ter 9 Qua 10 Qui 11 Sex 12 Sáb 13 Dom Atualmente não existem compromissos agendados.",
+        "resumo": "8 Ter 9 Qua 10 Qui 11 Sex 12 Sáb 13 Dom 14 Seg Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
       }
     }
