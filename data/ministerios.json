@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T10:48:14.304982+00:00",
+  "atualizado_em": "2026-12-12T03:47:57.905350+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,9 +19,70 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Última chuva de meteoros de 2026 ocorrerá de domingo para segunda-feira",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/ultima-chuva-de-meteoros-de-2026-ocorrera-de-domingo-para-segunda-feira",
+          "data": "11/12/2026",
+          "resumo": "O fenômeno atinge seu pico na madrugada do dia 14, da meia-noite até o amanhecer, com auge por volta das 2h"
+        },
+        {
+          "titulo": "Devemos conviver com o El Niño até o outono de 2027",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/devemos-conviver-com-o-el-nino-ate-o-outono-de-2027",
+          "data": "11/12/2026",
+          "resumo": "Magnitude do fenômeno indica que efeitos podem perdurar durante o declínio do aquecimento das águas do Pacífico tropical"
+        },
+        {
+          "titulo": "MCTI destina R$ 15 milhões à criação de rede de pesquisa em igualdade racial",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-destina-r-15-milhoes-a-criacao-de-rede-de-pesquisa-em-igualdade-racial",
+          "data": "10/12/2026",
+          "resumo": "Ministra Luciana Santos assinou termo de celebração durante a 8ª Plenária do Conselhão, em Brasília. Iniciativa vai subsidiar políticas públicas de enfrentamento ao racismo"
+        },
+        {
+          "titulo": "Ministra Luciana Santos participa de evento sobre os desafios da indústria brasileira",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/ministra-luciana-santos-participa-de-evento-sobre-os-desafios-da-industria-brasileira",
+          "data": "09/12/2026",
+          "resumo": "Programação incluiu debates sobre desenvolvimento industrial e a apresentação de novas tecnologias para o setor produtivo"
+        },
+        {
+          "titulo": "Workshop reúne representantes do setor mineral para revisar Programa Inova+Mineral",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/workshop-reune-representantes-do-setor-mineral-para-revisar-programa-inova-mineral",
+          "data": "09/12/2026",
+          "resumo": "Iniciativa busca integrar políticas públicas, instrumentos de financiamento, instituições de pesquisas e empresas para agregar a produção mineral"
+        },
+        {
+          "titulo": "Aplicativo apresentado na SNCT auxilia na identificação de sinais de perda auditiva e no planejamento de políticas de saúde",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/aplicativo-apresentado-na-snct-auxilia-na-identificacao-de-sinais-de-perda-auditiva-e-no-planejamento-de-politicas-de-saude",
+          "data": "09/12/2026",
+          "resumo": "Desenvolvida pela Sisassistiva, ferramenta automatizada mapeia perda de audição"
+        },
+        {
+          "titulo": "MCTI anuncia R$ 1,1 bilhão para infraestrutura de pesquisa no Brasil",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-anuncia-r-1-1-bilhao-para-infraestrutura-de-pesquisa-no-brasil",
+          "data": "09/12/2026",
+          "resumo": "Recursos do FNDCT serão destinados a dois novos editais do Pró-Infra, com foco na expansão e modernização da infraestrutura científica e tecnológica brasileira"
+        },
+        {
+          "titulo": "Período de registro para revisar relatório preliminar de mitigação do IPCC encerra em 26 de janeiro",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/periodo-de-registro-para-revisar-relatorio-preliminar-de-mitigacao-do-ipcc-encerra-em-26-de-janeiro",
+          "data": "09/12/2026",
+          "resumo": "Documento é contribuição do Grupo de Trabalho III para o Sétimo Ciclo de Avaliação do painel intergovernamental da ONU que avalia a ciência sobre mudança do clima"
+        },
+        {
+          "titulo": "Com investimento de quase R$ 14 milhões do MCTI, UFSC amplia infraestrutura de pesquisa",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/com-investimento-de-quase-r-14-milhoes-do-mcti-ufsc-amplia-infraestrutura-de-pesquisa",
+          "data": "09/12/2026",
+          "resumo": "Novo edifício reúne institutos dedicados ao desenvolvimento de materiais avançados e ao estudo dos oceanos e da biodiversidade marinha"
+        },
+        {
+          "titulo": "Sal da Terra: MCTI e Embrapa entregam primeira unidade de Agricultura Biossalina",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina",
+          "data": "08/12/2026",
+          "resumo": "Instalada na comunidade Fazenda Mata, em Sumé (PB), estrutura utiliza tecnologias para produção de alimentos e geração de renda no Semiárido"
+        }
+      ],
       "agenda": {
-        "resumo": "8 Ter 9 Qua 10 Qui 11 Sex 12 Sáb 13 Dom 14 Seg Atualmente não existem compromissos agendados.",
+        "resumo": "9 Qua 10 Qui 11 Sex 12 Sáb 13 Dom 14 Seg 15 Ter Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
       }
     }
