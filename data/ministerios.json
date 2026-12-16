@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T15:18:14.886554+00:00",
+  "atualizado_em": "2026-12-16T04:52:52.227058+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,9 +19,70 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "MCTI lança plano com 23 ações para ampliar a diversidade e a inclusão na ciência brasileira",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-lanca-plano-com-23-acoes-para-ampliar-a-diversidade-e-a-inclusao-na-ciencia-brasileira",
+          "data": "15/12/2026",
+          "resumo": "Iniciativas previstas para o biênio 2027-2028 abrangem acesso ao financiamento científico, formação tecnológica, valorização dos conhecimentos tradicionais e participação em espaços de liderança"
+        },
+        {
+          "titulo": "Coleção paradidática conecta o tema da mudança do clima com a sala de aula",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/colecao-paradidatica-conecta-o-tema-da-mudanca-do-clima-com-a-sala-de-aula",
+          "data": "15/12/2026",
+          "resumo": "Desenvolvido pelo projeto Ciência&Clima, material está alinhado aos itinerários formativos do ensino médio e conecta complexidades climáticas de diferentes áreas do conhecimento com a realidade dos territórios"
+        },
+        {
+          "titulo": "O que aconteceu com o buraco na camada de ozônio? Inpe lança livro que responde as dúvidas da população",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/o-que-aconteceu-com-o-buraco-na-camada-de-ozonio-inpe-lanca-livro-que-responde-as-duvidas-da-populacao",
+          "data": "15/12/2026",
+          "resumo": "Publicação gratuita reúne 23 perguntas enviadas por brasileiros de diferentes idades e respondidas com a colaboração de cerca de 30 especialistas"
+        },
+        {
+          "titulo": "CNPq investe R$ 4 milhões contra violência de gênero",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cnpq-investe-r-3-milhoes-contra-violencia-de-genero",
+          "data": "15/12/2026",
+          "resumo": "Edital financia estudos, tecnologias e ações de divulgação científica voltadas à proteção das mulheres no País; inscrições seguem até 2 de março de 2027."
+        },
+        {
+          "titulo": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/fibra-de-planta-pode-ajudar-a-remover-petroleo-do-mar-e-gerar-biocombustivel",
+          "data": "15/12/2026",
+          "resumo": "Pesquisa da Universidade Federal do Rio Grande do Norte mostra que um grama do algodão-de-seda pode retirar 180 gramas de petróleo após tratamento químico"
+        },
+        {
+          "titulo": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/especialistas-discutem-propostas-para-a-construcao-do-plano-nacional-de-tecnologia-social",
+          "data": "15/12/2026",
+          "resumo": "Promovido pelo MCTI, fórum reúne representantes do poder público, de instituições de pesquisa e da sociedade civil durante dois dias para discutir diretrizes e prioridades do Plano Nacional de Tecnologia Social"
+        },
+        {
+          "titulo": "Com participação do LNA, pesquisadores estudam campos magnéticos fora do Sistema Solar",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/com-participacao-do-lna-pesquisadores-estudam-campos-magneticos-fora-do-sistema-solar",
+          "data": "14/12/2026",
+          "resumo": "Observações ajudam a explicar evolução dos planetas e características que afetam sua habitabilidade"
+        },
+        {
+          "titulo": "Pesquisas brasileiras vencem todas as categorias do Prêmio Mercosul de Ciência e Tecnologia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/pesquisas-brasileiras-vencem-todas-as-categorias-do-premio-mercosul-de-ciencia-e-tecnologia",
+          "data": "14/12/2026",
+          "resumo": "Com R$ 200 mil em premiação, 19ª edição reconheceu trabalhos voltados à descarbonização e à transição energética. Estudante de 16 anos é o mais jovem entre os premiados"
+        },
+        {
+          "titulo": "Governo Federal lança Instituto Nacional de Inteligência Artificial no Recife",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/governo-federal-lanca-instituto-nacional-de-inteligencia-artificial-no-recife",
+          "data": "14/12/2026",
+          "resumo": "Com investimento de R$120,65 milhões do FNDCT, inciativa vai ampliar a pesquisa em inteligência artificial, a formação de profissionais e o desenvolvimento de novas tecnologias no Nordeste"
+        },
+        {
+          "titulo": "Nota de pesar — Cacique Raoni Metuktire",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/nota-de-pesar-2014-cacique-raoni-metuktire",
+          "data": "14/12/2026",
+          "resumo": ""
+        }
+      ],
       "agenda": {
-        "resumo": "12 Sáb 13 Dom 14 Seg 15 Ter 16 Qua 17 Qui 18 Sex Atualmente não existem compromissos agendados.",
+        "resumo": "13 Dom 14 Seg 15 Ter 16 Qua 17 Qui 18 Sex 19 Sáb Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
       }
     }
