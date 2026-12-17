@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:43:31.493091+00:00",
+  "atualizado_em": "2026-12-17T16:58:19.591438+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,9 +19,70 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Balanço MCTI 2023-2026: publicação destaca a recomposição de recursos, a aposta em IA e a construção de infraestrutura estratégica",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/balanco-mcti-2023-2026-publicacao-destaca-a-recomposicao-de-recursos-a-aposta-em-ia-e-a-construcao-de-infraestrutura-estrategica",
+          "data": "17/12/2026",
+          "resumo": "Revista intitulada Ciência Soberana: Uma Conversa sobre as Histórias, os Investimentos e as Conquistas do MCTI está disponível on-line"
+        },
+        {
+          "titulo": "Mulheres vencem as três categorias do Prêmio Jovem Cientista 2026 com pesquisas em inteligência artificial",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mulheres-vencem-as-tres-categorias-do-premio-jovem-cientista-2026-com-pesquisas-em-inteligencia-artificial",
+          "data": "16/12/2026",
+          "resumo": "Cerimônia em Brasília reconheceu projetos voltados à educação e à inclusão; iniciativa do CNPq, vinculado ao MCTI, recebeu mais de mil inscrições de todo o País"
+        },
+        {
+          "titulo": "LNCC abre inscrições para cursos de computação científica",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/lncc-abre-inscricoes-para-cursos-de-computacao-cientifica",
+          "data": "16/12/2026",
+          "resumo": "Atividades híbridas e remotas aproximam estudantes, pesquisadores e profissionais do mercado de ferramentas digitais aplicadas à pesquisa e à inovação no País"
+        },
+        {
+          "titulo": "Ceitec prepara fábrica para chips de carbeto de silício",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/ceitec-prepara-fabrica-para-chips-de-carbeto-de-silicio",
+          "data": "16/12/2026",
+          "resumo": "Estatal vai fabricar transistores Mosfet e diodos de potência. O início da qualificação da linha e a chegada dos equipamentos de encapsulamento estão previstos para o segundo semestre do ano que vem"
+        },
+        {
+          "titulo": "MCTI lança plano com 23 ações para ampliar a diversidade e a inclusão na ciência brasileira",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-lanca-plano-com-23-acoes-para-ampliar-a-diversidade-e-a-inclusao-na-ciencia-brasileira",
+          "data": "15/12/2026",
+          "resumo": "Iniciativas previstas para o biênio 2027-2028 abrangem acesso ao financiamento científico, formação tecnológica, valorização dos conhecimentos tradicionais e participação em espaços de liderança"
+        },
+        {
+          "titulo": "Coleção paradidática conecta o tema da mudança do clima com a sala de aula",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/colecao-paradidatica-conecta-o-tema-da-mudanca-do-clima-com-a-sala-de-aula",
+          "data": "15/12/2026",
+          "resumo": "Desenvolvido pelo projeto Ciência&Clima, material está alinhado aos itinerários formativos do ensino médio e conecta complexidades climáticas de diferentes áreas do conhecimento com a realidade dos territórios"
+        },
+        {
+          "titulo": "O que aconteceu com o buraco na camada de ozônio? Inpe lança livro que responde as dúvidas da população",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/o-que-aconteceu-com-o-buraco-na-camada-de-ozonio-inpe-lanca-livro-que-responde-as-duvidas-da-populacao",
+          "data": "15/12/2026",
+          "resumo": "Publicação gratuita reúne 23 perguntas enviadas por brasileiros de diferentes idades e respondidas com a colaboração de cerca de 30 especialistas"
+        },
+        {
+          "titulo": "CNPq investe R$ 4 milhões contra violência de gênero",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cnpq-investe-r-3-milhoes-contra-violencia-de-genero",
+          "data": "15/12/2026",
+          "resumo": "Edital financia estudos, tecnologias e ações de divulgação científica voltadas à proteção das mulheres no País; inscrições seguem até 2 de março de 2027."
+        },
+        {
+          "titulo": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/fibra-de-planta-pode-ajudar-a-remover-petroleo-do-mar-e-gerar-biocombustivel",
+          "data": "15/12/2026",
+          "resumo": "Pesquisa da Universidade Federal do Rio Grande do Norte mostra que um grama do algodão-de-seda pode retirar 180 gramas de petróleo após tratamento químico"
+        },
+        {
+          "titulo": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/especialistas-discutem-propostas-para-a-construcao-do-plano-nacional-de-tecnologia-social",
+          "data": "15/12/2026",
+          "resumo": "Promovido pelo MCTI, fórum reúne representantes do poder público, de instituições de pesquisa e da sociedade civil durante dois dias para discutir diretrizes e prioridades do Plano Nacional de Tecnologia Social"
+        }
+      ],
       "agenda": {
-        "resumo": "13 Dom 14 Seg 15 Ter 16 Qua 17 Qui 18 Sex 19 Sáb Atualmente não existem compromissos agendados.",
+        "resumo": "14 Seg 15 Ter 16 Qua 17 Qui 18 Sex 19 Sáb 20 Dom Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
       }
     }
