@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T17:44:42.001819+00:00",
+  "atualizado_em": "2026-12-23T01:07:22.102647+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -20,6 +20,36 @@
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
       "noticias": [
+        {
+          "titulo": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/estudo-identifica-desafios-e-oportunidades-para-a-industria-nacional-da-saude",
+          "data": "22/12/2026",
+          "resumo": "Iniciativa fortalece a produção nacional e amplia o acesso da população a tecnologias em saúde pelo SUS"
+        },
+        {
+          "titulo": "Museu Goeldi altera horários de visitação no fim do ano",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/museu-goeldi-altera-horarios-de-visitacao-no-fim-do-ano",
+          "data": "22/12/2026",
+          "resumo": "Visitantes do Parque Zoobotânico e da biblioteca devem ficar atentos ao calendário de funcionamento em Belém (PA)"
+        },
+        {
+          "titulo": "Nova Indústria Brasil transforma conhecimento em capacidade para o País",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/nova-industria-brasil-transforma-conhecimento-em-capacidade-para-o-pais",
+          "data": "22/12/2026",
+          "resumo": "Com R$ 46,7 bilhões em apoio da Finep a 3.675 projetos desde 2023, as seis missões da Nova Indústria Brasil tentam transformar pesquisa em produção nacional, da insulina glargina à transição energética"
+        },
+        {
+          "titulo": "Investimentos do MCTI no Centro-Oeste, no Norte e no Nordeste cresceram nos últimos quatro anos",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/investimentos-do-mcti-no-centro-oeste-no-norte-e-no-nordeste-cresceram-nos-ultimos-quatro-anos",
+          "data": "22/12/2026",
+          "resumo": "Com reserva de recursos para as três regiões nas chamadas públicas, o ministério começou a reverter décadas de concentração da ciência brasileira, fixando pesquisadores nos próprios territórios"
+        },
+        {
+          "titulo": "Centelha chega a todo o País e transforma ideias locais em novos negócios",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/centelha-chega-a-todo-o-pais-e-transforma-ideias-locais-em-novos-negocios",
+          "data": "22/12/2026",
+          "resumo": "Na terceira edição, o programa chegou aos 27 estados e ao Distrito Federal, mobilizou mais de 51 mil empreendedores e 20,9 mil ideias de 1.643 municípios, e mostra como pesquisa pode virar negócio longe dos grandes centros"
+        },
         {
           "titulo": "Pbia: Inteligência artificial verde-amarela para um Brasil soberano",
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/pbia-inteligencia-artificial-verde-amarela-para-um-brasil-soberano",
@@ -49,36 +79,6 @@
           "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-e-prefeitura-do-rio-de-janeiro-firmam-acordo-para-viabilizar-instalacao-de-supercomputador-na-cidade",
           "data": "18/12/2026",
           "resumo": "Desenvolvido em cooperação com a China, o equipamento terá investimento federal de R$ 1,2 bilhão. Ação faz parte do Plano Brasileiro de Inteligência Artificial, elaborado pelo MCTI"
-        },
-        {
-          "titulo": "Dez projetos inovadores são reconhecidos no Prêmio Finep de Inovação 2026",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/dez-projetos-inovadores-sao-reconhecidos-no-premio-finep-de-inovacao-2026",
-          "data": "18/12/2026",
-          "resumo": "Premiação valoriza iniciativas que transformam conhecimento em soluções para o desenvolvimento econômico, social e ambiental"
-        },
-        {
-          "titulo": "MCTI e Finep lançam edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-e-finep-lancam-edital-de-r-50-milhoes-para-levar-tecnologia-a-cooperativas-de-catadores",
-          "data": "18/12/2026",
-          "resumo": "Empresas, em parceria com cooperativas, têm até 25 de março para enviar propostas. O resultado preliminar da seleção será divulgado em 20 de abril"
-        },
-        {
-          "titulo": "Governo Federal lança plataforma para auxiliar pesquisadores com editais",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/governo-federal-lanca-plataforma-para-auxiliar-pesquisadores-com-editais",
-          "data": "18/12/2026",
-          "resumo": "Desenvolvida com a UFF, iniciativa reúne chamadas da Finep, do CNPq, da Capes e da Embrapii em ambiente acessível na internet"
-        },
-        {
-          "titulo": "MCTI entrega ao CCT Plano de Ação em Ciência, Tecnologia e Inovação construído por governo e sociedade",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-entrega-ao-cct-plano-de-acao-em-ciencia-tecnologia-e-inovacao-construido-por-governo-e-sociedade",
-          "data": "18/12/2026",
-          "resumo": "Documento reúne 14 programas prioritários para a implementação da Estratégia Nacional de Ciência, Tecnologia e Inovação entre 2027 e 2031"
-        },
-        {
-          "titulo": "Em reunião de encerramento do ciclo de gestão, CCT projeta os próximos cinco anos da ciência brasileira",
-          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/em-reuniao-de-encerramento-do-ciclo-de-gestao-cct-projeta-os-proximos-cinco-anos-da-ciencia-brasileira",
-          "data": "18/12/2026",
-          "resumo": "Encontro destacou a recuperação dos investimentos em ciência e tecnologia, os avanços do Plano Brasileiro de Inteligência Artificial e a formalização de parceria para instalação de supercomputador no Rio de Janeiro"
         }
       ],
       "agenda": {
