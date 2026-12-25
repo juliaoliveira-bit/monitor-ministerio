@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T01:08:02.181513+00:00",
+  "atualizado_em": "2026-12-25T17:25:06.747623+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,9 +19,70 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Supercomputadores ampliam capacidade do Brasil de transformar dados em soluções",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/supercomputadores-ampliam-capacidade-do-brasil-de-transformar-dados-em-solucoes",
+          "data": "24/12/2026",
+          "resumo": "Previsão de dez dias em menos de duas horas e resolução duas vezes maior: nova geração de supercomputadores do MCTI mira alertas mais rápidos e ciência em larga escala"
+        },
+        {
+          "titulo": "Conecta & Capacita une infraestrutura e formação para ampliar oportunidades no País",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/conecta-capacita-une-infraestrutura-e-formacao-para-ampliar-oportunidades-no-pais",
+          "data": "24/12/2026",
+          "resumo": "De infovias na Amazônia e centros estaduais de segurança cibernética a 1 mil laboratórios maker em escolas públicas e 10 mil vagas de formação em tecnologia, programa do MCTI leva conectividade e capacitação para além das capitais"
+        },
+        {
+          "titulo": "Pesquisadora do Instituto Mamirauá recebe prêmio latino-americano de primatologia",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/pesquisadora-do-instituto-mamiraua-recebe-premio-latino-americano-de-primatologia",
+          "data": "23/12/2026",
+          "resumo": "Anamélia de Jesus estuda o comportamento e a interação dos primatas há 19 anos"
+        },
+        {
+          "titulo": "Três gigantes para garantir o futuro da ciência brasileira",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/tres-gigantes-para-garantir-o-futuro-da-ciencia-brasileira",
+          "data": "23/12/2026",
+          "resumo": "Projetos estratégicos impulsionados pelo Ministério da Ciência, Tecnologia e Inovação, Sirius, Orion e Reator Multipropósito Brasileiro formam uma nova geração de infraestruturas científicas, que amplia a autonomia do País e transforma conhecimento em saúde e desenvolvimento"
+        },
+        {
+          "titulo": "Monitoramento e alertas ajudam população a se proteger de eventos extremos",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/monitoramento-e-alertas-ajudam-populacao-a-se-proteger-de-eventos-extremos",
+          "data": "23/12/2026",
+          "resumo": "Com expansão da rede do Cemaden para 1.358 municípios e alertas gratuitos por SMS e WhatsApp, o monitoramento de chuvas e deslizamentos tenta chegar à população antes do desastre"
+        },
+        {
+          "titulo": "Lei do Bem: duas décadas de apoio à inovação no Brasil",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/lei-do-bem-duas-decadas-de-apoio-a-inovacao-no-brasil",
+          "data": "23/12/2026",
+          "resumo": "Instrumento de incentivo para a indústria brasileira, a matéria reduz o risco de inovar e ajuda empresas como a Agrosystem, de Ribeirão Preto, a transformar pesquisa em produto para o campo"
+        },
+        {
+          "titulo": "Brasil investe em microlançador para colocar satélites em órbita sem depender de outros países",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-investe-em-microlancador-para-colocar-satelites-em-orbita-sem-depender-de-outros-paises",
+          "data": "23/12/2026",
+          "resumo": "Com R$ 189 milhões do FNDCT, consórcio de empresas nacionais desenvolve o Microlançador Brasileiro, enquanto novas missões de observação da Amazônia, do clima e do mar avançam no Inpe e na AEB"
+        },
+        {
+          "titulo": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/estudo-identifica-desafios-e-oportunidades-para-a-industria-nacional-da-saude",
+          "data": "22/12/2026",
+          "resumo": "Iniciativa fortalece a produção nacional e amplia o acesso da população a tecnologias em saúde pelo SUS"
+        },
+        {
+          "titulo": "Museu Goeldi altera horários de visitação no fim do ano",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/museu-goeldi-altera-horarios-de-visitacao-no-fim-do-ano",
+          "data": "22/12/2026",
+          "resumo": "Visitantes do Parque Zoobotânico e da biblioteca devem ficar atentos ao calendário de funcionamento em Belém (PA)"
+        },
+        {
+          "titulo": "Nova Indústria Brasil transforma conhecimento em capacidade para o País",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/nova-industria-brasil-transforma-conhecimento-em-capacidade-para-o-pais",
+          "data": "22/12/2026",
+          "resumo": "Com R$ 46,7 bilhões em apoio da Finep a 3.675 projetos desde 2023, as seis missões da Nova Indústria Brasil tentam transformar pesquisa em produção nacional, da insulina glargina à transição energética"
+        }
+      ],
       "agenda": {
-        "resumo": "21 Seg 22 Ter 23 Qua 24 Qui 25 Sex 26 Sáb 27 Dom Atualmente não existem compromissos agendados.",
+        "resumo": "22 Ter 23 Qua 24 Qui 25 Sex 26 Sáb 27 Dom 28 Seg Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
       }
     }
