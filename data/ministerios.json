@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T18:08:53.240834+00:00",
+  "atualizado_em": "2026-12-31T01:31:35.114451+00:00",
   "ministerios": {
     "mj": {
       "nome": "Ministério da Justiça e Segurança Pública",
@@ -19,7 +19,68 @@
     },
     "mcti": {
       "nome": "Ministério da Ciência, Tecnologia e Inovação",
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Tecnologia do INT transforma cadeiras de rodas em triciclos e chega à população de Maricá",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/tecnologia-do-int-transforma-cadeiras-de-rodas-em-triciclos-e-chega-a-populacao-de-marica",
+          "data": "30/12/2026",
+          "resumo": "Projeto disponibiliza mais de 20 equipamentos gratuitos para ampliar a mobilidade de pessoas com deficiência; lançamento também marca os 105 anos do Instituto"
+        },
+        {
+          "titulo": "ENCTI desenha a ciência da próxima década",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/encti-desenha-a-ciencia-da-proxima-decada",
+          "data": "30/12/2026",
+          "resumo": "Aprovada em julho de 2026, a Estratégia Nacional de Ciência, Tecnologia e Inovação 2024-2034 nasceu de mais de 270 eventos preparatórios, da 5ª Conferência Nacional e de 521 recomendações da comunidade científica e da sociedade"
+        },
+        {
+          "titulo": "Governo destina R$ 800 milhões a programa de infraestrutura científica na Amazônia Legal",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/governo-destina-r-800-milhoes-a-programa-de-infraestrutura-cientifica-na-amazonia-legal",
+          "data": "30/12/2026",
+          "resumo": "Aprovado em 2023, o Pró-Amazônia financia laboratórios no interior, redes de pesquisa com 1.365 bolsas, cooperação com países amazônicos e inovação em empresas da região"
+        },
+        {
+          "titulo": "MCTI anuncia estudo para CNPEM no Nordeste com projeto de tecnologia complementar ao Sirius",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-anuncia-estudo-para-cnpem-no-nordeste-com-projeto-de-tecnologia-complementar-ao-sirius",
+          "data": "30/12/2026",
+          "resumo": "Estudo vai dimensionar o investimento para implantação de infraestrutura científica complementar ao Sirius em Recife. MCTI também institui rede de pesquisa e inovação voltada à caprinovinocultura no Nordeste"
+        },
+        {
+          "titulo": "Ciência, tecnologia e inovação deixam legado de R$ 500 milhões na COP30 para o Pará",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/ciencia-tecnologia-e-inovacao-deixam-legado-de-r-500-milhoes-na-cop30-para-o-para",
+          "data": "30/12/2026",
+          "resumo": "Anunciados durante a conferência do clima em Belém, os recursos financiam pesquisas, preservação de acervos, bioeconomia e sustentabilidade, com R$ 40 milhões destinados ao Museu Goeldi e ao Museu das Amazônias"
+        },
+        {
+          "titulo": "Monitoramento do Inpe volta a alcançar todos os biomas do País",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/monitoramento-do-inpe-volta-a-alcancar-todos-os-biomas-do-pais",
+          "data": "30/12/2026",
+          "resumo": "Recomposição de equipes e investimentos permitiram retomar os mapas anuais de desmatamento dos seis biomas e ampliar os alertas diários para formações não florestais da Amazônia"
+        },
+        {
+          "titulo": "Na primeira gestão de uma ministra, MCTI destinou R$ 2 bilhões a políticas para mulheres na ciência",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/na-primeira-gestao-de-uma-ministra-mcti-destinou-r-2-bilhoes-a-politicas-para-mulheres-na-ciencia",
+          "data": "29/12/2026",
+          "resumo": "Da formação de meninas na escola pública à permanência de pesquisadoras mães na carreira, ações do Ministério combinam bolsas, chamadas específicas e reserva de vagas em áreas estratégicas"
+        },
+        {
+          "titulo": "Mais Ciência na Escola leva laboratórios e experimentação científica a escolas públicas de todo o País",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mais-ciencia-na-escola-leva-laboratorios-e-experimentacao-cientifica-a-escolas-publicas-de-todo-o-pais",
+          "data": "29/12/2026",
+          "resumo": "Criado em 2024 com R$ 100 milhões para mil laboratórios maker e ampliado em 2025 para 2 mil escolas, programa do MCTI combina equipamentos, bolsas de iniciação científica e formação de professores"
+        },
+        {
+          "titulo": "\"A ciência e a tecnologia são vetores decisivos para a verdadeira emancipação nacional\"",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/a-ciencia-e-a-tecnologia-sao-vetores-decisivos-para-a-verdadeira-emancipacao-nacional",
+          "data": "29/12/2026",
+          "resumo": "Engenheira eletricista, ex-prefeita de Olinda, ex-deputada federal e ex-vice-governadora de Pernambuco, Luciana Santos assumiu o ministério em janeiro de 2023 como a primeira mulher a comandar a pasta em mais de 40 anos de história."
+        },
+        {
+          "titulo": "Investimento em tecnologia assistiva transforma ciência em autonomia para pessoas com deficiência",
+          "link": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/investimento-em-tecnologia-assistiva-transforma-ciencia-em-autonomia-para-pessoas-com-deficiencia",
+          "data": "29/12/2026",
+          "resumo": "Com R$ 72,5 milhões do FNDCT, sistema nacional de laboratórios reúne 28 projetos que vão de próteses impressas em 3D a equipamentos para o esporte paralímpico e à formação de cães-guia"
+        }
+      ],
       "agenda": {
         "resumo": "27 Dom 28 Seg 29 Ter 30 Qua 31 Qui 1 Sex 2 Sáb Atualmente não existem compromissos agendados.",
         "link_agenda_completa": ""
